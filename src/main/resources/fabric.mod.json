@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "tntalert",
+  "version": "1.0.0",
+  "name": "TNT Alert",
+  "environment": "client",
+  "entrypoints": { "client": ["tntalert.TntAlert"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "fabric-api": "*" }
+}
